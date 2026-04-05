@@ -102,7 +102,7 @@ export function Topbar({ onMenuClick, toggleDarkMode, isDarkMode }) {
                     </div>
                     <div>
                       <h5 className="font-semibold text-slate-900 dark:text-white text-sm mb-0.5">Wire Transfer Received</h5>
-                      <p className="text-slate-500 dark:text-slate-400 text-xs mb-1">Incoming transfer of +$2,450.00 from Elena Rodriguez cleared.</p>
+                      <p className="text-slate-500 dark:text-slate-400 text-xs mb-1">Incoming transfer of +₹2,450.00 from Elena Rodriguez cleared.</p>
                       <p className="text-slate-400 dark:text-slate-500 text-[10px] font-medium uppercase tracking-wider">10 min ago</p>
                     </div>
                   </div>

@@ -239,7 +239,7 @@ export function Insights() {
                 <div className="w-full">
                   <div className="flex justify-between items-start mb-1">
                     <h4 className="font-semibold text-slate-900 dark:text-white">Unused Subscriptions</h4>
-                    <span className="text-xs font-bold text-emerald-600">Save $24/mo</span>
+                    <span className="text-xs font-bold text-emerald-600">Save ₹24/mo</span>
                   </div>
                   <p className="text-sm text-slate-500 dark:text-slate-400 mb-3">
                     We detected 2 streaming services you haven't used in 45 days.
@@ -293,7 +293,7 @@ export function Insights() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
          <MetricCard 
            title="AVG TRANSACTION" 
-           value="$142.50" 
+           value="₹142.50" 
            subtitle="5% from last week" 
            Icon={ArrowDown} 
            colorClass="text-emerald-600" 
@@ -301,7 +301,7 @@ export function Insights() {
          />
          <MetricCard 
            title="NET WORTH GROWTH" 
-           value="$4,120.00" 
+           value="₹4,120.00" 
            subtitle="1.2% Month-over-Month" 
            Icon={ArrowUp} 
            colorClass="text-emerald-600" 

@@ -55,12 +55,12 @@ export function BalanceChart({ transactions }) {
                 axisLine={false} 
                 tickLine={false} 
                 tick={{ fill: '#64748b', fontSize: 12 }}
-                tickFormatter={(value) => `$${value}`}
+                tickFormatter={(value) => `₹${value}`}
               />
               <Tooltip 
                 contentStyle={{ borderRadius: '8px', border: 'none', boxShadow: '0 4px 6px -1px rgb(0 0 0 / 0.1)', color: '#0f172a' }}
                 itemStyle={{ color: '#0f172a' }}
-                formatter={(value) => [`$${value}`, 'Balance']}
+                formatter={(value) => [`₹${value}`, 'Balance']}
               />
               <Area type="monotone" dataKey="balance" stroke="#4f46e5" strokeWidth={3} fillOpacity={1} fill="url(#colorBalance)" />
             </AreaChart>

@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     question: "What are the current wire transfer limits for Premium members?",
-    answer: "Premium members enjoy expanded daily limits of up to $500,000 for domestic wires and $250,000 for international SWIFT transfers. Limits can be temporarily increased by contacting your dedicated Concierge."
+    answer: "Premium members enjoy expanded daily limits of up to ₹500,000 for domestic wires and ₹250,000 for international SWIFT transfers. Limits can be temporarily increased by contacting your dedicated Concierge."
   },
   {
     question: "How is my data secured at Zorvyn Finance?",

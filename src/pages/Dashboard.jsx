@@ -70,7 +70,7 @@ export function Dashboard() {
           title="Net Savings" 
           amount={insights.netSavings} 
           icon={PiggyBank} 
-          footerLabel="Goal: $5,000 this month"
+          footerLabel="Goal: ₹5,000 this month"
         />
       </div>
 
@@ -99,7 +99,7 @@ export function Dashboard() {
                   <p className="text-sm text-amber-800 dark:text-amber-400 font-medium">Did you know?</p>
                 </div>
                 <p className="text-sm text-amber-900 dark:text-amber-300">
-                  Reducing dining out by 10% could add $150 to your net savings this month.
+                  Reducing dining out by 10% could add ₹150 to your net savings this month.
                 </p>
               </div>
 

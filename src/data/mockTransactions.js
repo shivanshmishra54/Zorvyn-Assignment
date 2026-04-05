@@ -1,12 +1,12 @@
 export const mockTransactions = [
-  { id: '1', date: '2023-10-01', amount: 5000, category: 'Salary', type: 'income', note: 'October Salary' },
-  { id: '2', date: '2023-10-02', amount: 1200, category: 'Housing', type: 'expense', note: 'Rent' },
-  { id: '3', date: '2023-10-05', amount: 150, category: 'Food', type: 'expense', note: 'Groceries' },
-  { id: '4', date: '2023-10-08', amount: 60, category: 'Transport', type: 'expense', note: 'Gas' },
-  { id: '5', date: '2023-10-12', amount: 200, category: 'Entertainment', type: 'expense', note: 'Concert tickets' },
-  { id: '6', date: '2023-10-15', amount: 800, category: 'Side Hustle', type: 'income', note: 'Freelance project' },
-  { id: '7', date: '2023-10-18', amount: 300, category: 'Food', type: 'expense', note: 'Dining out' },
-  { id: '8', date: '2023-10-22', amount: 50, category: 'Utilities', type: 'expense', note: 'Internet bill' },
-  { id: '9', date: '2023-10-25', amount: 100, category: 'Utilities', type: 'expense', note: 'Electric bill' },
-  { id: '10', date: '2023-10-28', amount: 120, category: 'Shopping', type: 'expense', note: 'New shoes' }
+  { id: '1', date: '2023-11-01', amount: 95000, category: 'Salary', type: 'income', note: 'Zorvyn Corp - Monthly', recipient: 'Zorvyn Corp', status: 'completed' },
+  { id: '2', date: '2023-11-02', amount: 45200, category: 'Housing', type: 'expense', note: 'Urban Living Rent', recipient: 'Urban Living', status: 'completed' },
+  { id: '3', date: '2023-11-05', amount: 1540, category: 'Food', type: 'expense', note: 'Starbucks Coffee', recipient: 'Starbucks', status: 'completed' },
+  { id: '4', date: '2023-11-08', amount: 2800, category: 'Transport', type: 'expense', note: 'Uber Ride', recipient: 'Uber Technologies', status: 'completed' },
+  { id: '5', date: '2023-11-12', amount: 12500, category: 'Entertainment', type: 'expense', note: 'Netflix Subscription', recipient: 'Netflix Inc', status: 'pending' },
+  { id: '6', date: '2023-11-15', amount: 8400, category: 'Side Hustle', type: 'income', note: 'Freelance Design', recipient: 'Upwork', status: 'completed' },
+  { id: '7', date: '2023-11-18', amount: 3200, category: 'Food', type: 'expense', note: 'Chipotle Mexican Grill', recipient: 'Chipotle', status: 'completed' },
+  { id: '8', date: '2023-11-22', amount: 5400, category: 'Utilities', type: 'expense', note: 'Electricity - Nov', recipient: 'Grid Power Corp', status: 'completed' },
+  { id: '9', date: '2023-11-25', amount: 1200, category: 'Utilities', type: 'expense', note: 'Internet Bill', recipient: 'Xfinity', status: 'completed' },
+  { id: '10', date: '2023-11-28', amount: 8900, category: 'Shopping', type: 'expense', note: 'Amazon Purchase', recipient: 'Amazon.com', status: 'completed' }
 ];
