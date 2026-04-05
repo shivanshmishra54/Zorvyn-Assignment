@@ -1,6 +1,5 @@
 # Zorvyn Finance Dashboard
 
-![Zorvyn Banner](https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=1200&h=300) <!-- Optional: Replace with a real screenshot of your app -->
 
 A sleek, modern financial dashboard built to provide high-fidelity wealth management analytics. Zorvyn offers an intuitive user interface mimicking enterprise-grade financial software, complete with interactive charts, state-managed role views, and tailored insights.
 
